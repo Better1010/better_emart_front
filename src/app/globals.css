@@ -1,0 +1,239 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: #F8F8F8;
+  @apply font-sans;
+  overflow-x: hidden;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 300px;
+}
+
+.btn-save,
+.btn-cancel {
+  margin: 10px;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+}
+
+
+.btn-save {
+  background-color: green;
+  color: white;
+}
+
+.btn-cancel {
+  background-color: red;
+  color: white;
+}
+
+.btn {
+  @apply rounded-xl;
+  
+}
+
+.card {
+  @apply rounded-xl;
+  border: 1px solid #d4d4d4;
+  padding-top: 10px;
+}
+
+.modal{
+  @apply rounded-xl;
+}
+
+.modal-botto{
+  @apply rounded-xl;
+}
+/* Default: hidden */
+.mobile-only {
+  display: none;
+}
+
+.app {
+  width: 95%;
+  margin: auto;
+  padding-top: 50px;
+}
+
+/* Visible on mobile devices */
+@media (max-width: 768px) {
+  .mobile-only {
+    display: block;
+  }
+  .app {
+    padding-top: 100px;
+  }
+}
+
+.carousel-item-padding-40-px {
+  padding-right: 40px;
+}
+
+
+.arrow-button {
+  background: rgba(255, 255, 255, 0.8);
+  color: #333;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 24px;
+}
+
+.arrow-button:first-child {
+  position: absolute;
+  left: -50px; /* Adjust the position of the left arrow as per your design */
+}
+
+.arrow-button:last-child {
+  position: absolute;
+  right: -50px; /* Adjust the position of the right arrow as per your design */
+}
+
+
+
+.category-card {
+  width: 150px;
+  height: 200px;
+}
+
+/* Clerk Sign In/Sign Up Customization */
+.cl-rootBox {
+  background-color: #f0fdf4 !important;
+}
+
+.cl-card {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.cl-formButtonPrimary {
+  background-color: #50AA1B !important;
+  color: #ffffff !important;
+}
+
+.cl-formButtonPrimary:hover {
+  background-color: #3d7f14 !important;
+}
+
+.cl-formButtonPrimary:active {
+  background-color: #2d5a0f !important;
+}
+
+.cl-formFieldInput {
+  border-color: #166534 !important;
+  border-width: 2px !important;
+}
+
+.cl-formFieldInput:focus {
+  border-color: #50AA1B !important;
+  box-shadow: 0 0 0 3px rgba(80, 170, 27, 0.1) !important;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-container {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navbar{
+  margin-bottom: 0px;
+ 
+  position: relative;
+
+}
+
+
+
+/* Add this to your global styles or the relevant CSS file */
+.truncate-multiline {
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* number of lines to show */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* Hide scrollbar but keep scrolling */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Maintenance Popup Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.3s ease-out;
+}
